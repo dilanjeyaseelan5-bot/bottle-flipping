@@ -96,7 +96,12 @@ input.onButtonPressed(Button.A, function () {
             `)
     }
 })
-// button b is rock    paper siccors
+// button b is rock    paper scisors
+// 
+// try and beat
+// 
+// 
+// 
 input.onButtonPressed(Button.B, function () {
     hand = randint(1, 3)
     if (hand == 1) {
@@ -109,6 +114,7 @@ input.onButtonPressed(Button.B, function () {
 })
 let hand = 0
 let Bottle = 0
+basic.showString("welcome!")
 basic.showLeds(`
     . . . . .
     . . . . .
