@@ -1,3 +1,4 @@
+// button a is the bottle flipping game
 input.onButtonPressed(Button.A, function () {
     Bottle = randint(1, 10)
     basic.showLeds(`
@@ -43,8 +44,15 @@ input.onButtonPressed(Button.A, function () {
         basic.showLeds(`
             . . . . .
             . . . . .
+            . . # . .
+            . . # . .
+            . . . . .
+            `)
+        basic.showLeds(`
+            . . . . .
             . . . . .
             . # # . .
+            . . . . .
             . . . . .
             `)
         basic.showLeds(`
@@ -88,6 +96,18 @@ input.onButtonPressed(Button.A, function () {
             `)
     }
 })
+// button b is rock    paper siccors
+input.onButtonPressed(Button.B, function () {
+    hand = randint(1, 3)
+    if (hand == 1) {
+        basic.showIcon(IconNames.SmallSquare)
+    } else if (hand == 2) {
+        basic.showIcon(IconNames.Square)
+    } else if (hand == 3) {
+        basic.showIcon(IconNames.Scissors)
+    }
+})
+let hand = 0
 let Bottle = 0
 basic.showLeds(`
     . . . . .
